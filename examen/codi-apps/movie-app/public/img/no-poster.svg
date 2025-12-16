@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Cap pòster disponible">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <rect x="180" y="110" width="440" height="230" rx="24" fill="#f8fafc" stroke="#94a3b8" stroke-width="8" stroke-dasharray="14 10"/>
+  <path d="M260 280l70-80 60 70 60-50 90 110H260z" fill="#cbd5e1" opacity="0.7"/>
+  <circle cx="520" cy="190" r="26" fill="#cbd5e1"/>
+  <text x="50%" y="50%" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#475569" font-weight="700">Sense pòster</text>
+</svg>

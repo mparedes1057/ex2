@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Paella ilustrada">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7c948"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <circle cx="400" cy="225" r="180" fill="#f97316" opacity="0.85"/>
+  <circle cx="400" cy="225" r="140" fill="#fef08a" opacity="0.9"/>
+  <g fill="#f59e0b" opacity="0.9">
+    <ellipse cx="380" cy="220" rx="90" ry="20"/>
+    <ellipse cx="430" cy="240" rx="60" ry="15"/>
+  </g>
+  <g fill="#16a34a" opacity="0.9">
+    <circle cx="340" cy="200" r="12"/>
+    <circle cx="460" cy="250" r="10"/>
+    <circle cx="420" cy="190" r="8"/>
+  </g>
+  <text x="50%" y="90%" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="38" fill="#1f2937" font-weight="700">Paella exprés</text>
+</svg>

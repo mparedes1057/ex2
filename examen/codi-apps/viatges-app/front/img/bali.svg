@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Bali">
+  <defs>
+    <linearGradient id="bbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#cffafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bbg)"/>
+  <rect x="100" y="320" width="600" height="18" rx="9" fill="#0f172a" opacity="0.15"/>
+  <rect x="150" y="250" width="500" height="70" rx="24" fill="#10b981" opacity="0.9"/>
+  <rect x="190" y="220" width="90" height="30" rx="10" fill="#047857"/>
+  <rect x="320" y="210" width="90" height="40" rx="12" fill="#047857"/>
+  <rect x="450" y="220" width="90" height="30" rx="10" fill="#047857"/>
+  <rect x="580" y="230" width="70" height="20" rx="8" fill="#047857"/>
+  <rect x="170" y="210" width="18" height="60" fill="#a16207"/>
+  <rect x="400" y="190" width="18" height="80" fill="#a16207"/>
+  <rect x="630" y="220" width="18" height="50" fill="#a16207"/>
+  <polygon points="180,210 160,230 200,230" fill="#15803d"/>
+  <polygon points="410,190 385,215 435,215" fill="#15803d"/>
+  <polygon points="640,220 620,240 660,240" fill="#15803d"/>
+  <text x="50%" y="84%" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#047857" font-weight="700">Bali</text>
+</svg>

@@ -1,0 +1,13 @@
+<IfModule mod_headers.c>
+  # Permetre CORS des de qualsevol origen (ajusta si vols restringir)
+  Header always set Access-Control-Allow-Origin "*"
+  Header always set Access-Control-Allow-Methods "GET, OPTIONS"
+  Header always set Access-Control-Allow-Headers "Content-Type, Authorization"
+</IfModule>
+
+# Resposta ràpida a preflight OPTIONS (si mod_rewrite està actiu)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_METHOD} OPTIONS
+  RewriteRule ^ - [R=204,L]
+</IfModule>

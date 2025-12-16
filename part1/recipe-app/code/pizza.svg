@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Pizza recién horneada">
+  <defs>
+    <linearGradient id="crust" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4b183"/>
+      <stop offset="100%" stop-color="#e69a63"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="#f8f3e7"/>
+  <circle cx="400" cy="225" r="190" fill="url(#crust)" stroke="#b5651d" stroke-width="10"/>
+  <circle cx="400" cy="225" r="150" fill="#facc15" opacity="0.92"/>
+  <g fill="#d13438">
+    <circle cx="340" cy="190" r="18"/>
+    <circle cx="430" cy="250" r="16"/>
+    <circle cx="470" cy="180" r="14"/>
+    <circle cx="360" cy="250" r="12"/>
+  </g>
+  <g fill="#15803d">
+    <ellipse cx="390" cy="210" rx="14" ry="8"/>
+    <ellipse cx="450" cy="210" rx="10" ry="7"/>
+    <ellipse cx="330" cy="245" rx="12" ry="7"/>
+  </g>
+  <g fill="#fef2c7" opacity="0.9">
+    <circle cx="380" cy="230" r="10"/>
+    <circle cx="440" cy="190" r="9"/>
+    <circle cx="470" cy="240" r="8"/>
+  </g>
+  <text x="50%" y="92%" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="36" fill="#1f2937" font-weight="700">Pizza casera</text>
+</svg>

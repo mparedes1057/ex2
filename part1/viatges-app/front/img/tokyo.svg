@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Tòquio">
+  <defs>
+    <linearGradient id="tbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef2f2"/>
+      <stop offset="100%" stop-color="#fee2e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#tbg)"/>
+  <rect x="140" y="310" width="520" height="14" rx="7" fill="#0f172a" opacity="0.2"/>
+  <rect x="210" y="200" width="40" height="110" fill="#1f2937"/>
+  <rect x="260" y="220" width="40" height="90" fill="#1f2937"/>
+  <rect x="310" y="190" width="40" height="120" fill="#1f2937"/>
+  <rect x="360" y="210" width="40" height="100" fill="#1f2937"/>
+  <rect x="410" y="180" width="40" height="130" fill="#1f2937"/>
+  <rect x="500" y="200" width="90" height="110" fill="#2563eb" opacity="0.9"/>
+  <rect x="530" y="160" width="30" height="150" fill="#1f2937"/>
+  <rect x="535" y="140" width="20" height="20" fill="#ef4444"/>
+  <rect x="535" y="120" width="20" height="20" fill="#f97316"/>
+  <text x="50%" y="85%" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#7f1d1d" font-weight="700">Tòquio</text>
+</svg>

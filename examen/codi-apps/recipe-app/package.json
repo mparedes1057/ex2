@@ -1,0 +1,11 @@
+{
+  "name": "recipe-app",
+  "version": "1.0.0",
+  "description": "Simple PHP Recipe Book with Images",
+  "dependencies": {
+    "bootstrap": "^5.3.3"
+  },
+  "scripts": {
+    "build": "mkdir -p public/css public/js && cp node_modules/bootstrap/dist/css/bootstrap.min.css public/css/ && cp node_modules/bootstrap/dist/js/bootstrap.bundle.min.js public/js/"
+  }
+}

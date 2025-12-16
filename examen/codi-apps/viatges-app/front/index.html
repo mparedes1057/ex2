@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Destins de viatge</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <style>
+    body {
+      background: radial-gradient(circle at 15% 20%, #f4f6fb, #e7ebf3 35%, #dfe3eb);
+      min-height: 100vh;
+    }
+    .trip-card {
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+      border: none;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .trip-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.12);
+    }
+    .trip-img {
+      object-fit: cover;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .chip {
+      display: inline-block;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: #0ea5e9;
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container py-5">
+    <header class="d-flex flex-column flex-md-row align-items-md-center justify-content-between mb-4">
+      <div>
+        <p class="text-muted mb-1">Inspiració per viatjar</p>
+        <h1 class="h3 mb-0">Destins destacats</h1>
+      </div>
+      <div class="mt-3 mt-md-0">
+        <input id="searchInput" type="search" class="form-control" placeholder="Cerca per ciutat o país">
+      </div>
+    </header>
+
+    <div id="tripsGrid" class="row g-4">
+      <!-- Targetes injectades via JS -->
+    </div>
+    <div id="status" class="mt-3 small text-muted"></div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script>
+    const API_URL = 'http://localhost:83/trips.json';
+    let trips = [];
+
+    const grid = document.getElementById('tripsGrid');
+    const searchInput = document.getElementById('searchInput');
+    const status = document.getElementById('status');
+
+    function setStatus(message = '', tone = 'text-muted') {
+      status.textContent = message;
+      status.className = `mt-3 small ${tone}`;
+    }
+
+    function formatEuros(value) {
+      return value.toLocaleString('ca-ES', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+    }
+
+    function renderList(filter = '') {
+      grid.innerHTML = '';
+      const lower = filter.trim().toLowerCase();
+      const filtered = lower
+        ? trips.filter(t =>
+            t.ciutat.toLowerCase().includes(lower) ||
+            t.pais.toLowerCase().includes(lower)
+          )
+        : trips;
+
+      if (!filtered.length) {
+        grid.innerHTML = '<div class="col-12 text-muted">Cap destí coincideix amb la cerca.</div>';
+        return;
+      }
+
+      filtered.forEach(trip => {
+        const col = document.createElement('div');
+        col.className = 'col-12 col-md-6 col-lg-4';
+        col.innerHTML = `
+          <div class="card trip-card h-100">
+            <div class="ratio ratio-16x9">
+              <img src="${trip.imatge}" class="card-img-top trip-img" alt="${trip.ciutat}, ${trip.pais}">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">${trip.ciutat}</h5>
+                <span class="badge text-bg-primary">${trip.dies} dies</span>
+              </div>
+              <p class="card-text text-muted mb-1">${trip.pais}</p>
+              <p class="fw-semibold mb-3">${formatEuros(trip.preu)}</p>
+              <div class="mt-auto">
+                <span class="chip">${trip.etiqueta}</span>
+              </div>
+            </div>
+          </div>
+        `;
+        grid.appendChild(col);
+      });
+    }
+
+    async function loadTrips() {
+      setStatus('Carregant destins des de api.viatges.org...');
+      grid.innerHTML = '<div class="col-12 text-muted">Carregant destins...</div>';
+      try {
+        const res = await fetch(API_URL);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        trips = await res.json();
+        setStatus('');
+        renderList();
+      } catch (err) {
+        console.error('Error carregant destins', err);
+        grid.innerHTML = '<div class="col-12 text-danger">No s\'han pogut carregar les dades de l\'API.</div>';
+        setStatus('Revisa l\'URL de l\'API i el CORS al servidor.', 'text-danger');
+      }
+    }
+
+    searchInput.addEventListener('input', (e) => renderList(e.target.value));
+    loadTrips();
+  </script>
+</body>
+</html>

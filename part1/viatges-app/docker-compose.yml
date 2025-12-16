@@ -1,0 +1,25 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: api-service
+    ports:
+      - "8083:80"
+    volumes:
+      - ./api/:/var/www/html/
+    networks:
+      - proxy_net
+  front:
+    image: nginx:latest
+    container_name: front-service
+    ports:
+      - "8082:80"
+    volumes:
+      - ./front/:/usr/share/nginx/html/
+    networks:
+      - proxy_net
+
+networks:
+  proxy_net:
+    external: true

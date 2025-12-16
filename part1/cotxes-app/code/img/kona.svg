@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Hyundai Kona EV">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#cffafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg5)"/>
+  <rect x="160" y="205" width="480" height="85" rx="28" fill="#0ea5e9"/>
+  <rect x="190" y="215" width="420" height="60" rx="20" fill="#0b4f6c"/>
+  <rect x="220" y="220" width="110" height="30" rx="8" fill="#e0f2fe"/>
+  <rect x="360" y="220" width="120" height="30" rx="8" fill="#e0f2fe"/>
+  <rect x="510" y="220" width="80" height="30" rx="8" fill="#e0f2fe"/>
+  <circle cx="240" cy="290" r="34" fill="#0f172a"/>
+  <circle cx="560" cy="290" r="34" fill="#0f172a"/>
+  <circle cx="240" cy="290" r="16" fill="#e5e7eb"/>
+  <circle cx="560" cy="290" r="16" fill="#e5e7eb"/>
+  <rect x="170" y="250" width="60" height="10" rx="4" fill="#a5f3fc"/>
+  <rect x="570" y="250" width="60" height="10" rx="4" fill="#a5f3fc"/>
+  <text x="50%" y="75%" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#0b4f6c" font-weight="700">Kona EV</text>
+</svg>

@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Paella expr\u00e9s",
+        "description": "Arroz con pollo, pimiento y azafr\u00e1n listo en 40 minutos. Sofr\u00ede, a\u00f1ade caldo y deja que el horno termine el trabajo.",
+        "image": "uploads\/paella.svg"
+    },
+    {
+        "title": "Brownies de chocolate",
+        "description": "Brownies h\u00famedos con cacao puro y nueces tostadas. Mezcla, hornea 25 minutos y deja reposar antes de cortar.",
+        "image": "uploads\/brownies.svg"
+    },
+    {
+        "title": "pizza",
+        "description": "asdfasdf",
+        "image": ""
+    },
+    {
+        "title": "asdf",
+        "description": "asdfasdf",
+        "image": "uploads\/1765819992_pizza.svg"
+    }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "ciutat": "París",
+    "pais": "França",
+    "dies": 4,
+    "preu": 780,
+    "imatge": "img/paris.svg",
+    "etiqueta": "Art i gastronomia"
+  },
+  {
+    "ciutat": "Tòquio",
+    "pais": "Japó",
+    "dies": 6,
+    "preu": 1550,
+    "imatge": "img/tokyo.svg",
+    "etiqueta": "Ciutat futurista"
+  },
+  {
+    "ciutat": "Roma",
+    "pais": "Itàlia",
+    "dies": 3,
+    "preu": 620,
+    "imatge": "img/roma.svg",
+    "etiqueta": "Història clàssica"
+  },
+  {
+    "ciutat": "Nova York",
+    "pais": "EUA",
+    "dies": 5,
+    "preu": 1420,
+    "imatge": "img/nyc.svg",
+    "etiqueta": "Escapada urbana"
+  },
+  {
+    "ciutat": "Bali",
+    "pais": "Indonèsia",
+    "dies": 7,
+    "preu": 1280,
+    "imatge": "img/bali.svg",
+    "etiqueta": "Platja i natura"
+  }
+]

@@ -1,0 +1,13 @@
+services:
+  nginx:
+      image: nginx:latest
+      volumes:
+        - ./code:/usr/share/nginx/html
+      ports:
+        - "8080:80"
+      networks:
+        - proxy_net
+
+networks:
+  proxy_net:
+    external: true
